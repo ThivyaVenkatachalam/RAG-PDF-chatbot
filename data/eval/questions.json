@@ -1,0 +1,20 @@
+[
+  {
+    "question": "What was TCS's revenue from operations growth in FY 2026?",
+    "expected_source": "annual-report-2025-2026.pdf",
+    "expected_page": 58,
+    "expected_keywords": ["4.6"]
+  },
+  {
+    "question": "What was Infosys's revenue from operations in FY 2025?",
+    "expected_source": "infosys-ar-25.pdf",
+    "expected_page": 242,
+    "expected_keywords": ["136,592"]
+  },
+  {
+    "question": "Who won the football World Cup in 2022?",
+    "expected_source": null,
+    "expected_page": null,
+    "expected_keywords": []
+  }
+]
