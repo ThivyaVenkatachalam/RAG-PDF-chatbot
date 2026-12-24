@@ -3,7 +3,8 @@ import os
 from dotenv import load_dotenv
 
 load_dotenv()
-
+MAX_DISTANCE = 0.38
+RERANK_MODEL = "cross-encoder/ms-marco-MiniLM-L-6-v2"
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 LLM_MODEL = "openai/gpt-oss-120b"
 MAX_DISTANCE = 0.6  # cosine distance cutoff for "I don't know"
